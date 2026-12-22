@@ -1,0 +1,7 @@
+release/
+*.exe
+*.dll
+*.zip
+*.pdb
+*.bak
+smoke-test/
